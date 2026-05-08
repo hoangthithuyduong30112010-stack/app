@@ -1,0 +1,6 @@
+{
+  "name": "GradeFlow - Tính Điểm Học Tập",
+  "description": "Phần mềm tính điểm trung bình môn, học kỳ, cả năm và xét danh hiệu học sinh (Xuất sắc, Giỏi, Khá) theo yêu cầu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
